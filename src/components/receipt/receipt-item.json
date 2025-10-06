@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_receipt_receipt_items",
+  "info": {
+    "displayName": "receipt-item"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "decimal"
+    },
+    "measureUnitCode": {
+      "type": "string"
+    },
+    "unitTaxBase": {
+      "type": "decimal"
+    },
+    "taxBase": {
+      "type": "decimal"
+    },
+    "unitTax": {
+      "type": "decimal"
+    },
+    "tax": {
+      "type": "decimal"
+    },
+    "unitRevenue": {
+      "type": "decimal"
+    },
+    "revenue": {
+      "type": "decimal"
+    },
+    "vatLevelId": {
+      "type": "integer"
+    },
+    "plu": {
+      "type": "integer"
+    },
+    "priceListId": {
+      "type": "integer"
+    },
+    "ean": {
+      "type": "string"
+    },
+    "externalId": {
+      "type": "string"
+    },
+    "referenceDocumentId": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_receipt_vat_rate_sums",
+  "info": {
+    "displayName": "vat-rate-sum"
+  },
+  "options": {},
+  "attributes": {
+    "vatRateId": {
+      "type": "integer"
+    },
+    "taxBase": {
+      "type": "decimal"
+    },
+    "tax": {
+      "type": "decimal"
+    }
+  },
+  "config": {}
+}

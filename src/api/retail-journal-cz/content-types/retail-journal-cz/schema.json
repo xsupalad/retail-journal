@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "retail_journals_cz",
+  "info": {
+    "singularName": "retail-journal-cz",
+    "pluralName": "retail-journals-cz",
+    "displayName": "retail-journal-cz"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "issuedAt": {
+      "type": "datetime"
+    },
+    "currencyCode": {
+      "type": "string",
+      "required": true
+    },
+    "posId": {
+      "type": "integer",
+      "required": true
+    },
+    "documentType": {
+      "type": "enumeration",
+      "enum": [
+        "PD",
+        "UF",
+        "ND",
+        "VY",
+        "VK"
+      ]
+    },
+    "receiptNumber": {
+      "type": "integer",
+      "required": false
+    },
+    "invoiceNumber": {
+      "type": "string"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "documentValue": {
+      "type": "decimal",
+      "required": true
+    },
+    "items": {
+      "type": "component",
+      "component": "receipt.receipt-item",
+      "repeatable": true
+    },
+    "vatRateSums": {
+      "type": "component",
+      "component": "receipt.vat-rate-sum",
+      "repeatable": true
+    },
+    "payments": {
+      "type": "component",
+      "component": "receipt.payment-entry",
+      "repeatable": true
+    }
+  }
+}

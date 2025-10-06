@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "retail_journals_sk",
+  "info": {
+    "singularName": "retail-journal-sk",
+    "pluralName": "retail-journals-sk",
+    "displayName": "retail-journal-sk"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

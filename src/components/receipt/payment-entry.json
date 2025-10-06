@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_receipt_payment_entries",
+  "info": {
+    "displayName": "payment-entry"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "CASH",
+        "CARD",
+        "VOUCHER",
+        "OTHER"
+      ]
+    },
+    "amount": {
+      "type": "decimal"
+    }
+  },
+  "config": {}
+}
